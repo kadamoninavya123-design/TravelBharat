@@ -1,0 +1,414 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.state-details-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7f5;
+  color: #263b32;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO */
+
+.sd-hero {
+  height: 420px;
+  position: relative;
+  background: linear-gradient(135deg, #123c35, #477d65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.sd-hero-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sd-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.25)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 10%;
+  color: white;
+}
+
+.sd-state-type {
+  color: #f3d17c;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.sd-hero-overlay h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.sd-hero-overlay p {
+  max-width: 650px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* STATE INFORMATION */
+
+.sd-state-info {
+  max-width: 1050px;
+  margin: -35px auto 30px;
+  position: relative;
+  z-index: 2;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.sd-info-label {
+  color: #75847c;
+  font-size: 14px;
+}
+
+.sd-state-info h3 {
+  margin: 10px 0 0;
+  color: #174b3d;
+}
+
+/* ABOUT STATE */
+
+.sd-about {
+  max-width: 1050px;
+  margin: 55px auto;
+  padding: 0 20px;
+}
+
+.sd-about h2,
+.sd-section-heading h2 {
+  color: #174b3d;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.sd-about p {
+  color: #58675f;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* DESTINATIONS SECTION */
+
+.sd-destinations {
+  padding: 50px 7%;
+  background: #edf2ee;
+}
+
+.sd-section-heading {
+  margin-bottom: 30px;
+}
+
+.sd-section-heading span {
+  color: #c18a32;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.sd-section-heading h2 {
+  margin-top: 10px;
+}
+
+.sd-section-heading p {
+  color: #68766e;
+}
+
+/* DESTINATION GRID */
+
+.sd-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.sd-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sd-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* DESTINATION IMAGE */
+
+.sd-card-image {
+  height: 230px;
+  position: relative;
+  background: #dce7df;
+}
+
+.sd-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sd-no-image {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #e4ebe5;
+  color: #52675a;
+}
+
+.sd-no-image span {
+  font-size: 38px;
+}
+
+.sd-no-image p {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.sd-category {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  background: #174b3d;
+  color: white;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* CARD CONTENT */
+
+.sd-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sd-card-content h3 {
+  color: #174b3d;
+  font-size: 21px;
+  margin: 0 0 10px;
+}
+
+.sd-city {
+  color: #bd8732;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.sd-description {
+  color: #65736b;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 70px;
+}
+
+/* BUTTONS */
+
+.sd-card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 15px;
+  flex-wrap: wrap;
+}
+
+.sd-card-buttons a {
+  flex: 1;
+  min-width: 110px;
+  text-align: center;
+  padding: 11px 9px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.sd-details-btn {
+  background: #174b3d;
+  color: white;
+}
+
+.sd-details-btn:hover {
+  background: #246b54;
+}
+
+.sd-location-btn {
+  background: #f0c66d;
+  color: #263b32;
+}
+
+.sd-location-btn:hover {
+  background: #e5b64f;
+}
+
+/* EMPTY MESSAGE */
+
+.sd-empty {
+  background: white;
+  padding: 45px 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.sd-empty h3 {
+  color: #174b3d;
+}
+
+.sd-empty p {
+  color: #68766e;
+}
+
+/* BACK LINK */
+
+.sd-back {
+  margin-top: 45px;
+  text-align: center;
+}
+
+.sd-back a {
+  color: #174b3d;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.sd-back a:hover {
+  color: #c18a32;
+}
+
+/* FOOTER */
+
+.sd-footer {
+  background: #123c35;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.sd-footer h2 {
+  margin: 0 0 10px;
+}
+
+.sd-footer p {
+  font-size: 14px;
+  color: #d5e1da;
+  line-height: 1.6;
+}
+
+/* LOADING AND ERROR */
+
+.sd-loading,
+.sd-error {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 30px;
+  text-align: center;
+}
+
+.sd-error h2 {
+  color: #b42318;
+}
+
+.sd-error a {
+  color: #174b3d;
+  font-weight: bold;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .sd-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sd-state-info {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .sd-hero {
+    height: 350px;
+  }
+
+  .sd-hero-overlay {
+    padding: 25px;
+  }
+
+  .sd-hero-overlay h1 {
+    font-size: 34px;
+  }
+
+  .sd-hero-overlay p {
+    font-size: 15px;
+  }
+
+  .sd-state-info {
+    grid-template-columns: 1fr;
+    margin: 20px 15px 30px;
+  }
+
+  .sd-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sd-about {
+    margin: 35px auto;
+  }
+
+  .sd-destinations {
+    padding: 35px 5%;
+  }
+
+  .sd-card-buttons {
+    flex-direction: column;
+  }
+
+  .sd-card-buttons a {
+    width: 100%;
+  }
+
+  .sd-section-heading h2 {
+    font-size: 25px;
+  }
+}
