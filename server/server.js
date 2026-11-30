@@ -8,7 +8,15 @@ const connectDB = require("./config/db");
 const app = express();
 
 // MIDDLEWARE
-app.use(cors());
+app.use(cors({
+  origin: [
+    "https://travel-bharat-blond.vercel.app",
+    "http://localhost:5173"
+  ],
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
+
 app.use(express.json());
 
 // HOME API
@@ -51,9 +59,7 @@ const startServer = async () => {
     await connectDB();
 
     app.listen(PORT, () => {
-      console.log(
-        `TravelBharat server running on port ${PORT}`
-      );
+      console.log(`TravelBharat server running on port ${PORT}`);
     });
 
   } catch (error) {
